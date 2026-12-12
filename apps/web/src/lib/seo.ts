@@ -25,10 +25,10 @@ export function websiteJsonLd(){
 export function personJsonLd(){
  return {'@context':'https://schema.org','@type':'Person',
   '@id':personId(),name:site.name,jobTitle:site.role,
-  description:'Developer building React web applications, Firebase projects and responsive user interfaces.',
+  description:'MD Sakib Mollah provides full-stack web development, cross-platform mobile app development and practical AI integration.',
   url:publicUrl('/'),image:publicUrl('/images/sakib-client-photo.webp'),
   sameAs:[site.github,site.linkedin],
-  knowsAbout:['React','Next.js','Firebase','Node.js','MongoDB','Responsive Web Development']};
+  knowsAbout:['React','Next.js','Firebase','Node.js','MongoDB','Responsive Web Development','React Native','Expo','AI Integration','REST APIs']};
 }
 export function breadcrumbJsonLd(items:readonly BreadcrumbItem[]){
  if(items.length<2)throw new Error('At least two breadcrumbs required');

@@ -1,7 +1,7 @@
 export const site={
  name:'MD Sakib Mollah',role:'Full-Stack Web, Mobile & AI Developer',
  url:process.env.NEXT_PUBLIC_SITE_URL||(process.env.NODE_ENV==='production'?'https://mdsakibmollah.vercel.app':'http://localhost:3000'),
- description:'MD Sakib Mollah builds modern full-stack web experiences, responsive React apps, Firebase-powered solutions, mobile applications and AI integrations. Explore projects and get in touch.',
+ description:'Hire MD Sakib Mollah for full-stack web development, React and Next.js websites, mobile apps and AI integration. Explore public projects and request a consultation.',
  github:'https://github.com/cehfdrmdsakibmollah',
  linkedin:'https://www.linkedin.com/in/cehfdrmdsakibmollah',
  google:'https://share.google/s4UTMkHu7GTcHqAp0',
